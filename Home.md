@@ -5,4 +5,5 @@ $ rails destroy scaffold MyApp  (don't forget to rollback migrations if you did 
 
 $ rails g scaffold Thing #=> an empty model and a full controller   
 $ rails g scaffold Thing attr1:type attr2:type #=> add attributes to the model.  
-  NOTE To add unique constraints: `title:string:uniq` 
+>To add unique constraints: `title:string:uniq`   
+ This adds a line to the change method : #=> `add_index :things, :title, unique: true` 
